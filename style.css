@@ -1,0 +1,11 @@
+body {
+    background-color: rgb(128, 177, 223);
+}
+#container {
+    background-color: white;
+    width: 500px;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px auto;
+
+}
